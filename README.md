@@ -168,18 +168,17 @@ Full stack web application for detecting redundancies in relational data and vis
   </a>
 </h3>
 
-<sub><b>CLOUD · NLP AUTOMATION</b></sub>
+<sub><b>FULL-STACK WEB DEVELOPMENT · AI AGENT</b></sub>
 
 <p>
-Serverless job collection and NLP scoring pipeline for
-discovering German tech roles.
+German tech jobs with Python, React, TypeScript, CV matching, and AI analysis.
 </p>
 
 <p>
-  <code>AWS Lambda</code>
-  <code>DynamoDB</code>
-  <code>spaCy</code>
   <code>Python</code>
+  <code>TypeScript</code>
+  <code>AWS DynamoDB</code>
+  <code>LangGraph</code>
 </p>
 
 <p>
